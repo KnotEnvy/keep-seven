@@ -1,8 +1,6 @@
 # KEEP SEVEN — First Tally: Plenty
 
-A browser first-person shooter: one complete stage in the style of Stephen King's
-*Dark Tower* series (western, decayed far future, quiet horror). The world, names and
-text are original; nothing is taken from the books.
+A western-horror first-person shooter from Hacktivate Nation Studios. **First Tally: Plenty** is one complete, playable stage built in Three.js, with original characters, setting, and story.
 
 You play the last sworn Reeve. She carries six rounds for the work and a sealed
 seventh she has vowed never to fire, and she is tracking a man who spoils wells through
@@ -84,3 +82,7 @@ the test browser into `.tools/` (Linux, no root needed), then `npm run assets`.
 
 Useful checks: `npm run typecheck`, `npm run validate`, `npm run test:unit`,
 `npm run check:assets`, `node --test tests/e2e/`.
+
+---
+
+**Hacktivate Nation Studios** · [Games & devlogs](https://hacktivatenation.itch.io/) · [YouTube](https://www.youtube.com/@hacktivatenation) · [Build updates on X](https://x.com/Hacktivate16708)
