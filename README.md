@@ -1,6 +1,6 @@
 # KEEP SEVEN — First Tally: Plenty
 
-A western-horror first-person shooter from Hacktivate Nation Studios. **First Tally: Plenty** is one complete, playable stage built in Three.js, with original characters, setting, and story.
+A western-horror first-person shooter from Hacktivate Nation Studios. **First Tally: Plenty** is one complete, playable stage built in Three.js, with original characters, setting, and story. Its western, far-future mood takes inspiration from Stephen King’s *Dark Tower* series; the game does not adapt its world or characters.
 
 You play the last sworn Reeve. She carries six rounds for the work and a sealed
 seventh she has vowed never to fire, and she is tracking a man who spoils wells through
